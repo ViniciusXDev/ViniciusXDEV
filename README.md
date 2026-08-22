@@ -1,4 +1,2 @@
-![chrome offline game cast](assets/screenshot.gif)
 
-@@ -29,3 +29,8 @@ Play [here]()
-<br>
+![](https://raw.githubusercontent.com/zouariste/corona-runner/gh-pages/assets/corona-runner.gif)
